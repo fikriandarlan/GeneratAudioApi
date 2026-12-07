@@ -1,3 +1,5 @@
+### 🚀 [Try Live Demo → generataudioapi.vercel.app](https://generataudioapi.vercel.app/)
+
 # 🎧 GeneratAudioApi
 
 > **Algorithmic Focus Soundscape & Real-Time Web Audio Synthesizer**  
